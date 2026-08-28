@@ -1,0 +1,26 @@
+{
+  "action": "update",
+  "type": "Issue",
+  "createdAt": "2026-05-08T12:00:00.000Z",
+  "organizationId": "example-org-id",
+  "webhookId": "example-webhook-id",
+  "webhookTimestamp": 1778241600000,
+  "data": {
+    "id": "12345678-1234-1234-1234-123456789abc",
+    "identifier": "INC-123",
+    "title": "Checkout failures increased in production",
+    "description": "Users are reporting intermittent checkout failures after the latest release. Please investigate payment and app logs.",
+    "priority": 1,
+    "url": "https://linear.app/example/issue/INC-123/checkout-failures-increased-in-production",
+    "labels": [
+      {
+        "id": "label-debug-auto",
+        "name": "debug:auto"
+      },
+      {
+        "id": "label-incident",
+        "name": "incident"
+      }
+    ]
+  }
+}
