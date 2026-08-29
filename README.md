@@ -4,6 +4,10 @@ Debug-o-Rally is a local, configurable incident-investigation runner for Linear 
 
 The project is sponsored by Rally Europe B.V., but it is not tied to Rally's application stack. Operators provide their own target repository, prompt template, and optional MCP server requirements.
 
+### Why this exists
+
+The webhook-to-agent loop is not new — Linear can already assign issues to hosted agents like Codex, Cursor, and Devin. Debug-o-Rally exists for teams that want that first-pass triage initiated from their own environment and under their own configuration: it runs on the operator's machine, keeps Codex's local filesystem access read-only, and posts only the final diagnosis back to Linear. Repository access, runtime artifacts, and MCP credentials remain under the operator's control; prompts and any context supplied to Codex are processed according to the operator's OpenAI account and data controls. The project is small enough to audit in full, records the verbatim prompt sent to Codex, and scopes investigations to the local repository and MCP servers the operator has already configured.
+
 ## Security model
 
 Debug-o-Rally is designed to run on an operator's machine and binds to `127.0.0.1`. The `/runs` endpoints have no application-level authentication and must not be exposed directly to the internet.
